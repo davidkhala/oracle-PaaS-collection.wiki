@@ -7,4 +7,5 @@
 - Collaboration>Documents
     - Raw files are stored in bucket with name like 8CAC5DA4087A3138213B0140DA9B9D0B_renditions_001
     - [Learn more](https://docs.oracle.com/en/cloud/paas/content-cloud/managing-content/manage-your-content.html)
+    - [API: files](https://docs.oracle.com/en/cloud/paas/content-cloud/rest-api-documents/api-files.html), [API: folders](https://docs.oracle.com/en/cloud/paas/content-cloud/rest-api-documents/api-folders.html)
 
