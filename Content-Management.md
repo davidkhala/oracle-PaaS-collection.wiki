@@ -1,0 +1,2 @@
+## Tier
+- Oracle Content Management Starter Edition does not support managing documents, folders, and files. consider upgrading to [Premium Edition](https://docs.oracle.com/pls/topic/lookup?ctx=en/cloud/paas/content-cloud/managing-content&id=CECSA-GUID-743500EB-B173-412D-996D-AFAA2C4F921A).
