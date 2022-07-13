@@ -1,4 +1,5 @@
-
+- Every twenty (20) files of any type stored in the Oracle Content Management documents file repository counts as one (1) asset; Every one hundred (100) files of any type stored in an Oracle Content Management business asset repository counts as one (1) asset; And every two hundred (200) files of any type that has been archived counts as one (1) asset.[Refer:Oracle PaaS and IaaS Universal Credits
+Service Descriptions]
 ### Starter Edition
 - Oracle Content Management Starter Edition does not support managing documents, folders, and files. consider upgrading to [Premium Edition](https://docs.oracle.com/pls/topic/lookup?ctx=en/cloud/paas/content-cloud/managing-content&id=CECSA-GUID-743500EB-B173-412D-996D-AFAA2C4F921A).
 
