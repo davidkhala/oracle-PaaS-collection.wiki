@@ -10,6 +10,4 @@
 - Oracle Analytics Publisher: `http://<OAS_IP_address>:port/xmlpserver`
 
 
-## Limit
-- Autonomous DB is not certified as RCU DB
 
