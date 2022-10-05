@@ -20,9 +20,8 @@ Oracle Analytics Server installs several schemas on the RCU Database and uses th
 ## [Installation](https://github.com/davidkhala/oracle-PaaS-collection/blob/main/analytic/OAS-install.md)
 
 ### Access point
-OAS: http://<OAS_Public_IP_Address>:port/analytics
-
-Oracle Analytics Publisher: http://OAS_IP_address:Port/xmlpserver
+- OAS: http://<OAS_Public_IP_Address>:port/analytics
+- Oracle Analytics Publisher: http://OAS_IP_address:Port/xmlpserver
 
 
 ## Limit
