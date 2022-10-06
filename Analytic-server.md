@@ -10,4 +10,5 @@
 - Oracle Analytics Publisher: `http://<OAS_IP_address>:9502/xmlpserver`
 
 
-
+### Reference
+[PDF](https://docs.oracle.com/en/middleware/bi/analytics-server/deploy-oas-cloud/deploying-oracle-analytics-server-oracle-cloud.pdf)
