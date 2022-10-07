@@ -25,7 +25,10 @@ Found end lines in
 For Application Cluster (RAC) Database use the format host1:port1^host2:port2@servicename
 ```
 - The Oracle connect string cannot accept the typical connection string format. Please follow above guidelines. 
-
+```
+[VALIDATION] [ERROR]:PreReq Check for create new schema failed.
+```
+- 
 
 ### Reference
 [PDF](https://docs.oracle.com/en/middleware/bi/analytics-server/deploy-oas-cloud/deploying-oracle-analytics-server-oracle-cloud.pdf)
