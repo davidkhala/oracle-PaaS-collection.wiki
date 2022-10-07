@@ -28,7 +28,10 @@ For Application Cluster (RAC) Database use the format host1:port1^host2:port2@se
 ```
 [VALIDATION] [ERROR]:PreReq Check for create new schema failed.
 ```
-- 
-
+### Deep dive
+[create_oas_domain.sh](https://github.com/davidkhala/oci-oracle-analytics-server/blob/master/terraform/computeinstance/templates/create_oas_domain.sh#L&)
+- -> `/u01/app/Oracle/Middleware/Oracle_Home/bi/bin/config.sh`, in line 98 it go into
+  - -> `/u01/app/Oracle/Middleware/Oracle_Home/oui/mw/common/framework/bin/configinternal.sh`
+  -  --> in line 141, it `java -cp /u01/app/Oracle/Middleware/Oracle_Home/oui/modules/installer-launch.jar oracle.as.install.configlauncher.GLCMConfigLauncher`
 ### Reference
 [PDF](https://docs.oracle.com/en/middleware/bi/analytics-server/deploy-oas-cloud/deploying-oracle-analytics-server-oracle-cloud.pdf)
