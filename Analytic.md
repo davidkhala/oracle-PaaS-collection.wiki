@@ -1,5 +1,7 @@
+
+## Documents index
 [preserve-grain](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acubi/what-is-preserve-grain.html)
 
+[Data-visualization Extensions](https://www.oracle.com/hk/business-analytics/data-visualization/extensions/)
 
-## Data-visualization Extensions
-- https://www.oracle.com/hk/business-analytics/data-visualization/extensions/
+[expression syntax](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acubi/expression-editor-reference.html)
