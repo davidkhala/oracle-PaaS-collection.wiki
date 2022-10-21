@@ -13,7 +13,7 @@
 
 OAC setup
 1. Enable Data Gateway
-  - OAC menu item Console --> Remote Data Connectivity --> Enable Data Gateway
+    - OAC menu item Console --> Remote Data Connectivity --> Enable Data Gateway
 
 Agents setup
 - Supported OS:
@@ -21,6 +21,7 @@ Agents setup
   - Windows
   - Linux
 - Installation
+  - [index](https://www.ateam-oracle.com/post/deploying-remote-data-gateway-in-oracle-analytics-cloud-for-data-visualization)
   - [Installing silently on Linux](https://www.ateam-oracle.com/post/installing-oracle-analytics-cloud-remote-data-gateway-silently)
 
 
