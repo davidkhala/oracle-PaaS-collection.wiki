@@ -8,14 +8,14 @@
 
 ## Security 
 
-### private network access 
+### Remote Data Connectivity
 **Remote Data Gateway (RDG)**
 
-![image](https://user-images.githubusercontent.com/7227589/197136528-cbf4e83c-7b28-4d2b-8b9d-ef4de2c65599.png)
+[Installing RDG silently on Linux](https://www.ateam-oracle.com/post/installing-oracle-analytics-cloud-remote-data-gateway-silently)
 
 
 **Private Access Channel (PAC)**
-
+![image](https://user-images.githubusercontent.com/7227589/197136528-cbf4e83c-7b28-4d2b-8b9d-ef4de2c65599.png)
 Private Access Channel is now available in Oracle Analytics and is recommended by Oracle for new connections to private data sources. 
 
 ## Price note
