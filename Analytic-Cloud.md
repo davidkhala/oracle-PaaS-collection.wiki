@@ -8,10 +8,15 @@
 
 ## Security 
 
-### Remote Data Gateway (RDG) and Private Access Channel (PAC)
+### private network access 
+**Remote Data Gateway (RDG)**
+
 ![image](https://user-images.githubusercontent.com/7227589/197136528-cbf4e83c-7b28-4d2b-8b9d-ef4de2c65599.png)
 
 
+**Private Access Channel (PAC)**
+
+Private Access Channel is now available in Oracle Analytics and is recommended by Oracle for new connections to private data sources. 
 
 ## Price note
 - Uploaded files to internal Object Storage will charge fee
