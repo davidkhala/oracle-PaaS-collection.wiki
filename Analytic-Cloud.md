@@ -11,7 +11,17 @@
 ### Remote Data Connectivity
 **Remote Data Gateway (RDG)**
 
-[Installing RDG silently on Linux](https://www.ateam-oracle.com/post/installing-oracle-analytics-cloud-remote-data-gateway-silently)
+OAC setup
+1. Enable Data Gateway
+  - OAC menu item Console --> Remote Data Connectivity --> Enable Data Gateway
+
+Agents setup
+- Supported OS:
+  - Mac
+  - Windows
+  - Linux
+- Installation
+  - [Installing silently on Linux](https://www.ateam-oracle.com/post/installing-oracle-analytics-cloud-remote-data-gateway-silently)
 
 
 **Private Access Channel (PAC)**
