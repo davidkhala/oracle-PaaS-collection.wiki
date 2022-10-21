@@ -7,6 +7,9 @@
   - [preview-2022.10] Feature disabled by default. To enable it, go to `Console` -- `System settings` -- `Preview` section
 
 ## Security 
+### User Access
+Shared in OAC instance level
+- Menu item `Console` -> `Users and Roles` -> Find the target user -> Grant role `DV Consumer` and `DV Content Author`
 
 ### Remote Data Connectivity
 Data Gateway replaces the Remote Data Connector utility that was used in earlier releases. Oracle recommends using Data Gateway for remote connections, except when connecting to remote Oracle Essbase data sources, in which case you should continue to use Remote Data Connector.
@@ -36,3 +39,11 @@ Agents setup
 
 ## Price note
 - Uploaded files to internal Object Storage will charge fee
+### BYOL
+Named User Plus (NUP) option
+- NUP cannot be configured as BYOL
+- Minimum NUP is 10
+- The actual OCPU assigned for NUP option is limited to 4 OCPU
+OCPU option
+- 1 OCPU for non-production
+  - cannot scale up more OCPU after provision
