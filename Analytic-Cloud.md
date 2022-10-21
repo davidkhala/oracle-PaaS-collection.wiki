@@ -39,13 +39,12 @@ Agents setup
 **Private Access Channel (PAC)**
 ![image](https://user-images.githubusercontent.com/7227589/197136528-cbf4e83c-7b28-4d2b-8b9d-ef4de2c65599.png)
 # Portable
-- Data Visualization export
+## Data Visualization Portable
+Export
   - In DV console, Click to top-right button Export -> "File" -> Powerpoint, PDF or Image format suupported
   - ![image](https://user-images.githubusercontent.com/7227589/197160171-c1b002da-c475-4d05-ac33-76208175cdf2.png)
+## Report and Analyses (Classic) Portable
 
-
-
-## Export the Results of Analyses
 You can export analyses results to various formats, including data and formatting in
 - Microsoft Office Excel
 - Adobe PDF
