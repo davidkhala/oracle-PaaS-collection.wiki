@@ -8,7 +8,7 @@
 
 ## Cache control
 Data source cache
-- In Dataset view -> Choose the table -> Click button at top-right "Edit Definition" -> "Data Access"数据访问 to "Live" 实时
+- In Dataset view -> Choose the table -> Click button at top-right "Edit Definition" -> "Data Access"数据访问 to "Live" 实时 | "Automatic Caching"
 
 ## Security 
 ### User Access
