@@ -38,6 +38,14 @@ Agents setup
 
 **Private Access Channel (PAC)**
 ![image](https://user-images.githubusercontent.com/7227589/197136528-cbf4e83c-7b28-4d2b-8b9d-ef4de2c65599.png)
+# Portable
+## Export the Results of Analyses
+You can export analyses results to various formats, including data and formatting in
+- Microsoft Office Excel
+- Adobe PDF
+- CSV formats, 
+- various data-only formats (that is, with no formatting).
+
 
 
 # Price note
