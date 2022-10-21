@@ -1,26 +1,25 @@
-# Oracle Analytic Cloud
 - consists of 3 components, Data Visualization, OBIEE, BI publisher
 
 
-## Connection Adapters
+# Connection Adapters
 - [Rest API](https://blogs.oracle.com/analytics/post/connect-oracle-analytics-to-rest-api-data-sources)
   - [preview-2022.10] Feature disabled by default. To enable it, go to `Console` -- `System settings` -- `Preview` section
 
-## Cache control
+# Cache control
 Data source cache
 - In Dataset view -> Choose the table -> Click button at top-right "Edit Definition" -> "Data Access"数据访问 to "Live" 实时 | "Automatic Caching"
 
-## Security 
-### User Access
+# Security 
+## User Access
 Shared in OAC instance level
 - Menu item `Console` -> `Users and Roles` -> Find the target user -> Grant role `DV Consumer` and `DV Content Author`
 
-### Remote Data Connectivity
+## Remote Data Connectivity
 Data Gateway replaces the Remote Data Connector utility that was used in earlier releases. Oracle recommends using Data Gateway for remote connections, except when connecting to remote Oracle Essbase data sources, in which case you should continue to use Remote Data Connector.
 
 Private Access Channel is now available in Oracle Analytics and is recommended by Oracle for new connections to private data sources. 
 
-#### Remote Data Gateway (RDG)
+### Remote Data Gateway (RDG)
 
 
 OAC setup
@@ -41,9 +40,9 @@ Agents setup
 ![image](https://user-images.githubusercontent.com/7227589/197136528-cbf4e83c-7b28-4d2b-8b9d-ef4de2c65599.png)
 
 
-## Price note
+# Price note
 - Uploaded files to internal Object Storage will charge fee
-### BYOL
+## BYOL
 Named User Plus (NUP) option
 - NUP cannot be configured as BYOL
 - Minimum NUP is 10
