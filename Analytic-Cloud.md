@@ -6,6 +6,10 @@
 - [Rest API](https://blogs.oracle.com/analytics/post/connect-oracle-analytics-to-rest-api-data-sources)
   - [preview-2022.10] Feature disabled by default. To enable it, go to `Console` -- `System settings` -- `Preview` section
 
+## Cache control
+Data source cache
+- In Dataset view -> Choose the table -> Click button at top-right "Edit Definition" -> "Data Access"数据访问 to "Live" 实时
+
 ## Security 
 ### User Access
 Shared in OAC instance level
