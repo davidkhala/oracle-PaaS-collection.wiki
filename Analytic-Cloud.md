@@ -9,7 +9,12 @@
 ## Security 
 
 ### Remote Data Connectivity
-**Remote Data Gateway (RDG)**
+Data Gateway replaces the Remote Data Connector utility that was used in earlier releases. Oracle recommends using Data Gateway for remote connections, except when connecting to remote Oracle Essbase data sources, in which case you should continue to use Remote Data Connector.
+
+Private Access Channel is now available in Oracle Analytics and is recommended by Oracle for new connections to private data sources. 
+
+#### Remote Data Gateway (RDG)
+
 
 OAC setup
 1. Enable Data Gateway
@@ -27,7 +32,7 @@ Agents setup
 
 **Private Access Channel (PAC)**
 ![image](https://user-images.githubusercontent.com/7227589/197136528-cbf4e83c-7b28-4d2b-8b9d-ef4de2c65599.png)
-Private Access Channel is now available in Oracle Analytics and is recommended by Oracle for new connections to private data sources. 
+
 
 ## Price note
 - Uploaded files to internal Object Storage will charge fee
