@@ -20,6 +20,8 @@ Data Gateway replaces the Remote Data Connector utility that was used in earlier
 Private Access Channel is now available in Oracle Analytics and is recommended by Oracle for new connections to private data sources. 
 
 ### Remote Data Gateway (RDG)
+[Download index page](https://www.oracle.com/middleware/technologies/oac-downloads.html#)
+
 
 
 OAC setup
