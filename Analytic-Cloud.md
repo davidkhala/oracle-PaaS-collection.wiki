@@ -80,3 +80,16 @@ Named User Plus (NUP) option
 OCPU option
 - 1 OCPU for non-production
   - cannot scale up more OCPU after provision
+
+
+# Limitation
+- [Row limit per provisioned OCPU](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acsom/create-services-oracle-analytics-cloud.html#GUID-164D8568-9AE3-4A74-9F1A-0D87B78713C9)
+- File-based dataset
+  - File size up to 250MB
+  - Up to 250 Data columns
+- Explain
+  - 请在唯一值数量少于 100 个的数据上重试
+- Data source schema change cannot be refresh
+  - Sometime, try to clear cache of your browser
+
+
