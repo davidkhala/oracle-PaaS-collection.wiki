@@ -1,9 +1,18 @@
 - consists of 3 components, Data Visualization, OBIEE, BI publisher
 
 
-# Connection Adapters
+# Integration
+
+## Connection Adapters for Data source
 - [Rest API](https://blogs.oracle.com/analytics/post/connect-oracle-analytics-to-rest-api-data-sources)
   - [preview-2022.10] Feature disabled by default. To enable it, go to `Console` -- `System settings` -- `Preview` section
+- OCI query service: A new option to connect flat files in Object Storage from OAC
+  - reuse ADB adapter with username `project`
+
+## OCI service Integration
+[OCI Vision](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acubi/integrate-oracle-analytics-cloud-oci-vision.html#GUID-DD87FD38-176B-4D0C-83B1-8106263DAC98)
+- Setup
+  - Mandate to create new API key and import the copied public key back to identity. You cannot reuse existing API key
 
 # Cache control
 Data source cache
@@ -11,9 +20,11 @@ Data source cache
 
 # Security 
 ## User Access
-Shared in OAC instance level
+Share in OAC instance level
 - Menu item `Console` -> `Users and Roles` -> Find the target user -> Grant role `DV Consumer` and `DV Content Author`
+Share the workbook
 
+Share the workbook folder
 ## Remote Data Connectivity
 Data Gateway replaces the Remote Data Connector utility that was used in earlier releases. Oracle recommends using Data Gateway for remote connections, except when connecting to remote Oracle Essbase data sources, in which case you should continue to use Remote Data Connector.
 
@@ -42,9 +53,10 @@ Agents setup
 ![image](https://user-images.githubusercontent.com/7227589/197136528-cbf4e83c-7b28-4d2b-8b9d-ef4de2c65599.png)
 # Portable
 ## Data Visualization Portable
-Export
-  - In DV console, Click to top-right button Export -> "File" -> Powerpoint, PDF or Image format suupported
-  - ![image](https://user-images.githubusercontent.com/7227589/197160171-c1b002da-c475-4d05-ac33-76208175cdf2.png)
+DV Export
+  - In DV console, Click to top-right button Export -> "File" -> Powerpoint, PDF or Image format suupported ![image](https://user-images.githubusercontent.com/7227589/197160171-c1b002da-c475-4d05-ac33-76208175cdf2.png)
+Workbook Export
+- You can export/import a Workbook as a .dva file
 ## Report and Analyses (Classic) Portable
 
 You can export analyses results to various formats, including data and formatting in
