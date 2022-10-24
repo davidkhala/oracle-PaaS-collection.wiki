@@ -55,6 +55,7 @@ Agents setup
 ## Data Visualization Portable
 DV Export
   - In DV console, Click to top-right button Export -> "File" -> Powerpoint, PDF or Image format suupported ![image](https://user-images.githubusercontent.com/7227589/197160171-c1b002da-c475-4d05-ac33-76208175cdf2.png)
+
 Workbook Export
 - You can export/import a Workbook as a .dva file 
 ![image](https://user-images.githubusercontent.com/7227589/197537171-1e85fd15-e0c0-4d38-b15c-d6f9b756726b.png)
