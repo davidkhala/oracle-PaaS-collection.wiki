@@ -13,6 +13,12 @@
 [OCI Vision](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acubi/integrate-oracle-analytics-cloud-oci-vision.html#GUID-DD87FD38-176B-4D0C-83B1-8106263DAC98)
 - Setup
   - Mandate to create new API key and import the copied public key back to identity. You cannot reuse existing API key
+# Data usage
+## Data Preparation
+Data Set
+- Exclude a column 
+  - Option: exclude before loading (useful when a column will crash OAC profiling process)
+  - Option: Delete/Hide Column after loading
 
 # Cache control
 Data source cache
@@ -51,6 +57,8 @@ Agents setup
 
 **Private Access Channel (PAC)**
 ![image](https://user-images.githubusercontent.com/7227589/197136528-cbf4e83c-7b28-4d2b-8b9d-ef4de2c65599.png)
+
+
 # Portable
 ## Data Visualization Portable
 DV Export
@@ -68,7 +76,8 @@ You can export analyses results to various formats, including data and formattin
 - CSV formats, 
 - various data-only formats (that is, with no formatting).
 
-
+# Ecosystem
+- [OAC extensions](https://www.oracle.com/hk/business-analytics/data-visualization/extensions/)
 
 # Price note
 - Uploaded files to internal Object Storage will charge fee
