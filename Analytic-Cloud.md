@@ -19,7 +19,7 @@ Data Set
 - Exclude a column 
   - Option: exclude before loading (useful when a column will crash OAC profiling process)
   - Option: Delete/Hide Column after loading
-
+- [Data quality insights](https://docs.oracle.com/en/cloud/paas/analytics-cloud/tutorial-data-quality_insights/index.html)
 # Cache control
 Data source cache
 - In Dataset view -> Choose the table -> Click button at top-right "Edit Definition" -> "Data Access"数据访问 to "Live" 实时 | "Automatic Caching"
@@ -38,8 +38,6 @@ Private Access Channel is now available in Oracle Analytics and is recommended b
 
 ### Remote Data Gateway (RDG)
 [Download index page](https://www.oracle.com/middleware/technologies/oac-downloads.html#)
-
-
 
 OAC setup
 1. Enable Data Gateway
