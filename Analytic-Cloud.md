@@ -98,5 +98,7 @@ OCPU option
   - 请在唯一值数量少于 100 个的数据上重试
 - Data source schema change cannot be refresh
   - Sometime, try to clear cache of your browser
-
+- Unsupported feature: guest access
+  - In OAS, report (Analytics Publisher) can be access by user without login in guest folder.
+  - Guest access is not supported with SSO. So it exlude Analytic Cloud
 
