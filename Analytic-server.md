@@ -1,9 +1,11 @@
-## Concepts
-
 - OAS is CPU-intensive workload
 
+# OAS on OCI MarketPlace 
+OAS on OCI MarketPlace is for customer who can use public cloud but they want to manage the instance by themselves.
+
+
 ## [RCU](https://github.com/davidkhala/oracle-PaaS-collection/blob/main/analytic/OAS/RCU.md)
-## [Installation](https://github.com/davidkhala/oracle-PaaS-collection/blob/main/analytic/OAS/install.md)
+## [Installation](https://github.com/davidkhala/oracle-PaaS-collection/blob/main/analytic/OAS/README.md)
 
 ### Access point
 - Oracle Analytics Server: `http://<OAS_Public_IP_Address>:9502/analytics`
@@ -33,5 +35,5 @@ For Application Cluster (RAC) Database use the format host1:port1^host2:port2@se
 - -> `/u01/app/Oracle/Middleware/Oracle_Home/bi/bin/config.sh`, in line 98 it go into
   - -> `/u01/app/Oracle/Middleware/Oracle_Home/oui/mw/common/framework/bin/configinternal.sh`
   -  --> in line 141, it `java -cp /u01/app/Oracle/Middleware/Oracle_Home/oui/modules/installer-launch.jar oracle.as.install.configlauncher.GLCMConfigLauncher`
-### Reference
+## Reference
 [PDF](https://docs.oracle.com/en/middleware/bi/analytics-server/deploy-oas-cloud/deploying-oracle-analytics-server-oracle-cloud.pdf)
