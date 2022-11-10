@@ -6,8 +6,8 @@
 ## Connection Adapters for Data source
 - [Rest API](https://blogs.oracle.com/analytics/post/connect-oracle-analytics-to-rest-api-data-sources)
   - [preview-2022.10] Feature disabled by default. To enable it, go to `Console` -- `System settings` -- `Preview` section
-- [JDBC](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acsds/set-jdbc-connection-data-source.html#GUID-FB2AEC3B-2178-48DF-8B9F-76ED2D6B5194)
-  - Pre-requisite: loading driver jar ahead is required.
+- [JDBC to Remote Data](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acsds/connect-remote-data-using-generic-jdbc.html#GUID-93DD9541-37A8-4947-AF3E-BDF1E108A678)
+  - Pre-requisite
 - OCI query service: A new option to connect flat files in Object Storage from OAC
   - reuse ADB adapter with username `project`
 
