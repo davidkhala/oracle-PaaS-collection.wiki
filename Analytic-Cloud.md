@@ -76,8 +76,6 @@ You can export analyses results to various formats, including data and formattin
 - CSV formats, 
 - various data-only formats (that is, with no formatting).
 
-# Ecosystem
-- [OAC extensions](https://www.oracle.com/hk/business-analytics/data-visualization/extensions/)
 
 # Price note
 - Uploaded files to internal Object Storage will charge fee
