@@ -49,7 +49,7 @@ Agents setup
 - Supported OS:
   - Mac
   - Windows
-  - Linux
+  - Linux Desktop, TODO silent install 
 - Installation
   - [Blog: A-team: RDG index](https://www.ateam-oracle.com/post/deploying-remote-data-gateway-in-oracle-analytics-cloud-for-data-visualization)
   - [Blog: A-team: Installing silently on Linux](https://www.ateam-oracle.com/post/installing-oracle-analytics-cloud-remote-data-gateway-silently)
