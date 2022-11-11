@@ -3,14 +3,14 @@
 
 # Integration
 
-## Connection Adapters for Data source
+## Connect Data source
 - [Rest API](https://blogs.oracle.com/analytics/post/connect-oracle-analytics-to-rest-api-data-sources)
   - [preview-2022.10] Feature disabled by default. To enable it, go to `Console` -- `System settings` -- `Preview` section
 - [JDBC to local data source](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acsds/connect-remote-data-using-generic-jdbc.html#GUID-93DD9541-37A8-4947-AF3E-BDF1E108A678)
   - You can't use generic JDBC connections for local data sources. It means internet JDBC is not allowed without Remote Data Gateway(RDG)
 - OCI query service: A new option to connect flat files in Object Storage from OAC
   - reuse ADB adapter with username `project`
-
+- If you want data modelers to be able to use these connection details, check **System connection**
 ## OCI service Integration
 [OCI Vision](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acubi/integrate-oracle-analytics-cloud-oci-vision.html#GUID-DD87FD38-176B-4D0C-83B1-8106263DAC98)
 - Setup
