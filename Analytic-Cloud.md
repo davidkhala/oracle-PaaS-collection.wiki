@@ -42,8 +42,9 @@ Private Access Channel is now available in Oracle Analytics and is recommended b
 [Download index page](https://www.oracle.com/middleware/technologies/oac-downloads.html#)
 
 OAC setup
-1. Enable Data Gateway
+1. Enable RDG
     - OAC menu item Console --> Remote Data Connectivity --> Enable Data Gateway
+    - If we disable RDG, all existing connection relying on RDG will disappear
 
 Agents setup
 - Supported OS:
