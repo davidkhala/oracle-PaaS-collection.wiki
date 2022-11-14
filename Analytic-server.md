@@ -8,6 +8,8 @@ OAS on OCI MarketPlace is for customer who can use public cloud but they want to
 ## [RCU](https://github.com/davidkhala/oracle-PaaS-collection/blob/main/analytic/OAS/RCU.md)
 ## [Installation](https://github.com/davidkhala/oracle-PaaS-collection/blob/main/analytic/OAS/README.md)
 
+## Connect
+- [JDBC](https://docs.oracle.com/en/middleware/bi/analytics-server/user-oas/create-jdbc-connections.html)
 ### Access point
 - Oracle Analytics Server: `http://<OAS_Public_IP_Address>:9502/analytics`
 - Oracle Analytics Publisher: `http://<OAS_IP_address>:9502/xmlpserver`
