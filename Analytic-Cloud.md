@@ -1,11 +1,16 @@
 - consists of 3 components, Data Visualization, OBIEE, BI publisher
+# Features under Preview
+Preview features are features disabled by default but to be released. To enable it, go to `Console` -- `System settings` -- `Preview` section
 
+As of 2022.11
+- Generic Rest Connector
+- Excel Export
+- Semantic Modeler
 
 # Integration
 
 ## Connect Data source
 - [Rest API](https://blogs.oracle.com/analytics/post/connect-oracle-analytics-to-rest-api-data-sources)
-  - [preview-2022.10] Feature disabled by default. To enable it, go to `Console` -- `System settings` -- `Preview` section
 - [JDBC to local data source](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acsds/connect-remote-data-using-generic-jdbc.html#GUID-93DD9541-37A8-4947-AF3E-BDF1E108A678)
   - You can't use generic JDBC connections for local data sources. It means internet JDBC is not allowed without Remote Data Gateway(RDG). Disable of RDG will automatically hide existing JDBC connection
 - OCI query service: A new option to connect flat files in Object Storage from OAC
