@@ -10,3 +10,5 @@
 [expression syntax](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acubi/expression-editor-reference.html)
 
 [Customize your Data Enrichment](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acabi/add-custom-knowledge-data-enrichment.html)
+
+[Choose the right Modeling tool](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acsmd/modeling-enterprise-data.html#GUID-704D9499-0725-453A-9064-3FBF5A9282D6)
