@@ -1,10 +1,5 @@
-# Semantic Model
-
-## Connection
-Prerequisite
-- [A data source connection must have the `System Connection` field selected to make it available for semantic model development.](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acmdg/data-source-connections-semantic-models.html)
-- [Immutable] The existing data sources not configured as `System connection` cannot be updated for Semantic Model use. You have to create a new one.
-- [Exclusive for Semantic Model] Data source of `System Connection` type cannot be used in Data Visualization Dataset. 
+# Private Access Channel
+- [A-Team Series](https://www.ateam-oracle.com/post/oracle-analytics-private-access-channel-series)
 
 ## Documents index
 [preserve-grain](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acubi/what-is-preserve-grain.html)
