@@ -4,6 +4,10 @@
 - By default, OAS uses Weblogic user mechanism
 - [Identity Servers and Access Certificated Providers](https://docs.oracle.com/en/middleware/bi/analytics-server/administer-oas/certification-identity-servers-and-access.html)
 - [Steps](https://docs.oracle.com/en/middleware/bi/analytics-server/security-oas/sso-configuration-tasks-oracle-analytics-server.html)
+# HA Cluster
+[Deploy for HA](https://docs.oracle.com/en/middleware/bi/analytics-server/administer-oas/deploy-high-availability.html)
+
+[Enterprise Deployment Guide for Oracle Analytics Server](https://docs.oracle.com/en/middleware/bi/analytics-server/enterprise-deploy-oas/enterprise-deployment-overview.html)
 
 # OAS on OCI MarketPlace 
 OAS on OCI MarketPlace is for customer who can use public cloud but they want to manage the instance by themselves.
