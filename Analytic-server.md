@@ -9,6 +9,8 @@
 
 [Enterprise Deployment Guide for Oracle Analytics Server](https://docs.oracle.com/en/middleware/bi/analytics-server/enterprise-deploy-oas/enterprise-deployment-overview.html)
 
+[Active-passive](https://docs.oracle.com/en/middleware/bi/analytics-server/administer-oas/components-clustered-environment.html#GUID-42905AFA-ED39-458F-9096-C8932D4F3C10)
+
 Per customer reference, OAS HA deployment costs many man-hours than expect. It is not recommended.
 
 # [Backup and recovery](https://docs.oracle.com/en/middleware/bi/analytics-server/administer-oas/backup-and-recovery.html)
