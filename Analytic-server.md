@@ -9,6 +9,11 @@
 
 [Enterprise Deployment Guide for Oracle Analytics Server](https://docs.oracle.com/en/middleware/bi/analytics-server/enterprise-deploy-oas/enterprise-deployment-overview.html)
 
+Per customer reference, OAS HA deployment costs many man-hours than expect. It is not recommended.
+
+# [Backup and recovery](https://docs.oracle.com/en/middleware/bi/analytics-server/administer-oas/backup-and-recovery.html)
+ 
+
 # OAS on OCI MarketPlace 
 OAS on OCI MarketPlace is for customer who can use public cloud but they want to manage the instance by themselves.
 
