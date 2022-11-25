@@ -10,3 +10,8 @@ Service Descriptions]
     - [Learn more](https://docs.oracle.com/en/cloud/paas/content-cloud/managing-content/manage-your-content.html)
     - [API: files](https://docs.oracle.com/en/cloud/paas/content-cloud/rest-api-documents/api-files.html), [API: folders](https://docs.oracle.com/en/cloud/paas/content-cloud/rest-api-documents/api-folders.html)
 
+# 3rd party integration
+
+## [Sharepoint](https://docs.oracle.com/en/cloud/paas/content-cloud/solutions/configure-microsoft-sharepoint-online-content-connector.html)
+After you configure and enable a Microsoft SharePoint Online content connector, you can connect to it and pull content from Microsoft SharePoint Online into Oracle Content Management.
+
