@@ -1,5 +1,6 @@
 - OAS is CPU-intensive workload
 - [OAS vs OAC](https://docs.oracle.com/en/middleware/bi/analytics-server/whats-different-oas/index.html#OASWD-GUID-5D7E3560-EE10-4801-969F-6EFBF9236C87)
+
 # User AuthN
 - By default, OAS uses Weblogic user mechanism
 - [Identity Servers and Access Certificated Providers](https://docs.oracle.com/en/middleware/bi/analytics-server/administer-oas/certification-identity-servers-and-access.html)
@@ -28,7 +29,8 @@ OAS on OCI MarketPlace is for customer who can use public cloud but they want to
 ### Access point
 - Oracle Analytics Server: `http://<OAS_Public_IP_Address>:9502/analytics`
 - Oracle Analytics Publisher: `http://<OAS_IP_address>:9502/xmlpserver`
-
+### API
+Refer to OBIEE Integrator guide
 
 ## Troubleshoot
 Found end lines in `/var/log/oas_create_domain.log`
