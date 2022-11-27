@@ -20,6 +20,9 @@ As of 2022.11
 [OCI Vision](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acubi/integrate-oracle-analytics-cloud-oci-vision.html#GUID-DD87FD38-176B-4D0C-83B1-8106263DAC98)
 - Setup
   - Mandate to create new API key and import the copied public key back to identity. You cannot reuse existing API key
+
+## OAC API
+[Help Center](https://docs.oracle.com/en/cloud/paas/analytics-cloud/acapi/index.html)
 # Data usage
 ## Data Preparation
 Data Set
