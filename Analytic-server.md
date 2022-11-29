@@ -28,6 +28,7 @@ OAS on OCI MarketPlace is for customer who can use public cloud but they want to
 - [JDBC](https://docs.oracle.com/en/middleware/bi/analytics-server/user-oas/create-jdbc-connections.html)
 ### Access point
 - Oracle Analytics Server: `http://<OAS_Public_IP_Address>:9502/analytics`
+- Oracle Analytics Server: `http(s)://<OAS_Public_IP_Address>:9502/dv/ui`
 - Oracle Analytics Publisher: `http://<OAS_IP_address>:9502/xmlpserver`
 ### API
 Refer to OBIEE Integrator guide
