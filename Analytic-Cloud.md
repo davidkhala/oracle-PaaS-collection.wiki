@@ -1,4 +1,4 @@
-- consists of 3 components, Data Visualization, OBIEE, BI publisher
+
 # Features under Preview
 Preview features are features disabled by default but to be released. To enable it, go to `Console` -- `System settings` -- `Preview` section
 
