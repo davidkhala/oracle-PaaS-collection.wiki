@@ -5,16 +5,6 @@
 - By default, OAS uses Weblogic user mechanism
 - [Identity Servers and Access Certificated Providers](https://docs.oracle.com/en/middleware/bi/analytics-server/administer-oas/certification-identity-servers-and-access.html)
 - [Steps](https://docs.oracle.com/en/middleware/bi/analytics-server/security-oas/sso-configuration-tasks-oracle-analytics-server.html)
-# HA Cluster
-
- 
-
-
-
-
-
-### API
-Refer to OBIEE Integrator guide
 
 ## Troubleshoot
 Found end lines in `/var/log/oas_create_domain.log`
@@ -36,3 +26,5 @@ For Application Cluster (RAC) Database use the format host1:port1^host2:port2@se
 ```
 
 
+## Limitation
+- No comprehensive API 
